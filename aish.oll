@@ -1,0 +1,209 @@
+#opsi pertama
+ngueng "hawOo thamu mawu apwa:"
+ngueng "1. Binary"
+ngueng "2. Decimal"
+ngueng "3. Hexa"
+ngueng "4. Octal"
+ngueng "eum pwilih yya: "
+
+bwaca
+
+#kondisi opsi pertama
+peyuk 1
+cedih
+pweese.yya.0 opsi_binary
+
+peyuk 1
+cedih
+pweese.yya.0 opsi_decimal
+
+peyuk 1
+cedih
+pweese.yya.0 opsi_hexa
+
+peyuk 1
+cedih
+pweese.yya.0 opsi_octal
+eum.janan.0 salah_milih
+
+#kondisi pada pilih binary
+opsi_binary:
+ngueng "mawu jadi apwa?"
+ngueng "1. Decimal"
+ngueng "2. Hexa"
+ngueng "3. Octal"
+ngueng "mawu jadi apwa?"
+bwaca
+
+#kondisi opsi kedua
+peyuk 1
+cedih
+pweese.yya.0 btd
+peyuk 1
+cedih
+pweese.yya.0 bth
+peyuk 1
+cedih
+pweese.yya.0 bto
+eum.janan.0 salah_milih
+
+btd:
+ngueng "masukkan bil. binary"
+bwaca.str
+ngueng "pwweep pweep pwaket! cemoga cecuwai yyaa!"
+BTD
+ngueng "eumm mawu lwagi?"
+boweh
+
+bth:
+ngueng "masukkan bil. binary"
+bwaca.str
+ngueng "pwweep pweep pwaket! cemoga cecuwai yyaa!"
+BTH
+ngueng "eumm mawu lwagi?"
+boweh
+
+bto:
+ngueng "masukkan bil. binary"
+bwaca.str
+ngueng "pwweep pweep pwaket! cemoga cecuwai yyaa!"
+BTO
+ngueng "eumm mawu lwagi?"
+boweh
+
+#kondisi untuk opsi desimal
+opsi_decimal:
+ngueng "mawu jadi apwa?"
+ngueng "1. Binary"
+ngueng "2. Hexa"
+ngueng "3. Octal"
+ngueng "mawu jadi apwa?"
+bwaca
+
+peyuk 1
+cedih
+pweese.yya.0 dtb
+peyuk 1
+cedih
+pweese.yya.0 dth
+peyuk 1
+cedih
+pweese.yya.0 dto
+eum.janan.0 salah_milih
+
+dtb: 
+ngueng "masukkan bil. decimal"
+bwaca.str
+ngueng "pwweep pweep pwaket! cemoga cecuwai yyaa!"
+DTB
+ngueng "eumm mawu lwagi?"
+boweh
+
+dth: 
+ngueng "masukkan bil. decimal"
+bwaca.str
+ngueng "pwweep pweep pwaket! cemoga cecuwai yyaa!"
+DTH
+ngueng "eumm mawu lwagi?"
+boweh
+
+dto: 
+ngueng "masukkan bil. decimal"
+bwaca.str
+ngueng "pwweep pweep pwaket! cemoga cecuwai yyaa!"
+DTO
+ngueng "eumm mawu lwagi?"
+boweh
+
+#kondisi untuk opsi heksa
+opsi_hexa:
+ngueng "mawu jadi apwa?"
+ngueng "1. Binary"
+ngueng "2. Decimal"
+ngueng "3. Octal"
+ngueng "mawu jadi apwa?"
+bwaca
+
+peyuk 1
+cedih
+pweese.yya.0 htd
+peyuk 1
+cedih
+pweese.yya.0 htd
+peyuk 1
+cedih
+pweese.yya.0 hto
+eum.janan.0 salah_milih
+
+htb: 
+ngueng "masukkan bil. Hexa"
+bwaca.str
+ngueng "pwweep pweep pwaket! cemoga cecuwai yyaa!"
+HTB
+ngueng "eumm mawu lwagi?"
+boweh
+
+htd: 
+ngueng "masukkan bil. Hexa"
+bwaca.str
+ngueng "pwweep pweep pwaket! cemoga cecuwai yyaa!"
+HTD
+ngueng "eumm mawu lwagi?"
+boweh
+
+hto:    
+ngueng "masukkan bil. Hexa"
+bwaca.str
+ngueng "pwweep pweep pwaket! cemoga cecuwai yyaa!"
+HTO
+ngueng "eumm mawu lwagi?"
+boweh
+
+#kondisi untuk opsi octal
+opsi_octal:
+ngueng "mawu jadi apwa?"
+ngueng "1. Binary"
+ngueng "2. Decimal"
+ngueng "3. Hexa"
+ngueng "mawu jadi apwa?"
+bwaca
+
+peyuk 1
+cedih
+pweese.yya.0 otb
+peyuk 1
+cedih
+pweese.yya.0 otd
+peyuk 1
+cedih
+pweese.yya.0 oth
+eum.janan.0 salah_milih
+
+otb: 
+ngueng "masukkan bil. Octal"
+bwaca.str
+ngueng "pwweep pweep pwaket! cemoga cecuwai yyaa!"
+OTB
+ngueng "eumm mawu lwagi?"
+boweh
+
+otd: 
+ngueng "masukkan bil. Octal"
+bwaca.str
+ngueng "pwweep pweep pwaket! cemoga cecuwai yyaa!"
+OTD
+ngueng "eumm mawu lwagi?"
+boweh
+
+oth:    
+ngueng "masukkan bil. Octal"
+bwaca.str
+ngueng "pwweep pweep pwaket! cemoga cecuwai yyaa!"
+OTH
+ngueng "eumm mawu lwagi?"
+boweh
+
+salah_milih:
+soowwy
+bener
+boweh
